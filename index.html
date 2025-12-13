@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Denis | Desenvolvedor Front-End</title>
+    
+    <meta name="description" content="Portfólio de Pedro Denis - Desenvolvedor Front-End especializado em HTML, CSS e JavaScript. Confira meus projetos e habilidades.">
+    <meta name="keywords" content="desenvolvedor front-end, HTML, CSS, JavaScript, portfólio, web developer">
+    <meta name="author" content="Pedro Denis">
+    
+    <!-- Open Graph para redes sociais -->
+    <meta property="og:title" content="Pedro Denis | Desenvolvedor Front-End">
+    <meta property="og:description" content="Portfólio profissional - Desenvolvimento web moderno e responsivo">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/images/icone pd.jpeg">
+</head>
+<body>
+    <!-- Menu de Navegação -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#inicio" class="logo">Portfo<span class="highlight">Lio</span></a>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                    <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero / Início -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h3 class="hero-subtitle">Olá, eu sou</h3>
+                    <h1 class="hero-title">Pedro Denis</h1>
+                    <h2 class="hero-role">Desenvolvedor <span class="highlight">Front-End</span></h2>
+                    <p class="hero-description">
+                        Criando experiências web modernas, responsivas e acessíveis com HTML, CSS e JavaScript.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                        <a href="#contato" class="btn btn-secondary">Entre em Contato</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/pedro-denis-947798198/" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Pedro07-hub" target="_blank" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/pedrodenis07" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/images/foto-inicial.jpg" alt="Pedro Denis - Desenvolvedor Front-End">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre <span class="highlight">Mim</span></h2>
+            <div class="sobre-content">
+                <div class="sobre-image">
+                    <img src="assets/images/minha-foto.jpg" alt="Foto de Pedro Denis">
+                </div>
+                <div class="sobre-text">
+                    <h3>Desenvolvedor Front-End & Estudante de ADS</h3>
+                    <p>
+                        Atualmente cursando <strong>Análise e Desenvolvimento de Sistemas</strong> no CESUCA Centro Universitário. 
+                        Sou apaixonado por tecnologia e desenvolvimento web, com foco especial em criar interfaces 
+                        modernas, intuitivas e responsivas.
+                    </p>
+                    <p>
+                        Tenho experiência prática com <strong>HTML5, CSS3 e JavaScript</strong>, além de familiaridade com 
+                        Git, responsividade e boas práticas de desenvolvimento. Busco constantemente novos desafios 
+                        para expandir meus conhecimentos e contribuir com projetos inovadores.
+                    </p>
+                    <div class="sobre-info">
+                        <div class="info-item">
+                            <span class="info-label">Nome:</span>
+                            <span class="info-value">Pedro Denis</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">denispedro176@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Localização:</span>
+                            <span class="info-value">RS, Brasil</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Formação:</span>
+                            <span class="info-value">Análise e Desenvolvimento de Sistemas</span>
+                        </div> <!-- CORRIGIDO: fechamento da div -->
+                    </div>
+                    <a href="assets/docs/cv/CV Pedro denis 12-25.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer" download>
+                        <i class="fas fa-download"></i> Baixar Currículo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Habilidades -->
+    <section class="habilidades" id="habilidades">
+        <div class="container">
+            <h2 class="section-title">Minhas <span class="highlight">Habilidades</span></h2>
+            <p class="section-subtitle">
+                Domínio das principais tecnologias front-end para criação de interfaces modernas e funcionais.
+            </p>
+            
+            <div class="skills-container">
+                <!-- Habilidades Técnicas -->
+                <div class="skills-category">
+                    <h3><i class="fas fa-code"></i> Tecnologias Front-End</h3>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fab fa-html5"></i> HTML5
+                            </span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress html-progress"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fab fa-css3-alt"></i> CSS3
+                            </span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress css-progress"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fab fa-js"></i> JavaScript
+                            </span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress js-progress"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Outras Habilidades -->
+                <div class="skills-category">
+                    <h3><i class="fas fa-tools"></i> Outras Competências</h3>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fas fa-mobile-alt"></i> Design Responsivo
+                            </span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress responsive-progress"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fab fa-git-alt"></i> Git & Versionamento
+                            </span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress git-progress"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fas fa-paint-brush"></i> UI/UX Design
+                            </span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress ui-progress"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section class="projetos" id="projetos">
+        <div class="container">
+            <h2 class="section-title">Meus <span class="highlight">Projetos</span></h2>
+            <p class="section-subtitle">
+                Confira alguns dos projetos que desenvolvi para aprimorar minhas habilidades.
+            </p>
+            
+            <div class="projetos-grid">
+                <!-- Projeto 1 - Site Pessoal -->
+                <article class="projeto-card">
+                    <div class="projeto-img">
+                        <img src="assets/images/img portfolio-pessoal.jpg" alt="Site Pessoal - Pedro Denis">
+                        <div class="projeto-overlay">
+                            <a href="https://pedro07-hub.github.io/portfolio-natureza/" target="_blank" class="projeto-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3 class="projeto-title">Portfólio Pessoal</h3>
+                        <p class="projeto-desc">
+                            Meu próprio site portfólio desenvolvido com HTML, CSS e JavaScript puro. 
+                            Design responsivo, animações suaves e código semântico.
+                        </p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsivo</span>
+                        </div>
+                        <div class="projeto-links">
+                            <a href="https://pedro07-hub.github.io/portfolio-natureza/" target="_blank" class="btn btn-small">
+                                <i class="fas fa-eye"></i> Acessar projeto
+                            </a>
+                            <a href="https://github.com/Pedro07-hub/portfolio-natureza" target="_blank" class="btn btn-small btn-outline">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Projeto 2 - Landing Page -->
+                <article class="projeto-card">
+                    <div class="projeto-img">
+                        <img src="assets/images/img landing.png" alt="Landing Page Moderna">
+                        <div class="projeto-overlay">
+                            <a href="https://pedro07-hub.github.io/denistech/" target="_blank" class="projeto-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3 class="projeto-title">Landing Page Moderna</h3>
+                        <p class="projeto-desc">
+                            Página de conversão para produto digital com design limpo, 
+                            animações CSS e formulário funcional. Totalmente responsiva.
+                        </p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Flexbox</span>
+                            <span class="tech-tag">Grid</span>
+                        </div>
+                        <div class="projeto-links">
+                            <a href="https://pedro07-hub.github.io/denistech/" target="_blank" class="btn btn-small">
+                                <i class="fas fa-eye"></i> Acessar projeto
+                            </a>
+                            <a href="https://github.com/Pedro07-hub/denistech" target="_blank" class="btn btn-small btn-outline">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Projeto 3 - Calculadora -->
+                <article class="projeto-card">
+                    <div class="projeto-img">
+                        <img src="assets/images/img calculadora.png" alt="Calculadora JavaScript">
+                        <div class="projeto-overlay">
+                            <a href="https://pedro07-hub.github.io/calculadora-js/" target="_blank" class="projeto-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3 class="projeto-title">Calculadora JS</h3>
+                        <p class="projeto-desc">
+                            Calculadora funcional com operações básicas, memória e histórico. 
+                            Interface moderna com tema claro/escuro. Desenvolvida com JavaScript puro.
+                        </p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">DOM</span>
+                            <span class="tech-tag">LocalStorage</span>
+                        </div>
+                        <div class="projeto-links">
+                            <a href="https://pedro07-hub.github.io/calculadora-js/" target="_blank" class="btn btn-small">
+                                <i class="fas fa-eye"></i> Acessar projeto
+                            </a>
+                            <a href="https://github.com/Pedro07-hub/calculadora-js" target="_blank" class="btn btn-small btn-outline">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Projeto 4 - Dashboard -->
+                <article class="projeto-card">
+                    <div class="projeto-img">
+                        <img src="assets/images/dashboard.png" alt="Dashboard Analytics">
+                        <div class="projeto-overlay">
+                            <a href="https://pedro07-hub.github.io/dashboad/" target="_blank" class="projeto-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3 class="projeto-title">Dashboard Analytics</h3>
+                        <p class="projeto-desc">
+                            Painel administrativo com gráficos, tabelas e métricas. 
+                            Interface construída com CSS Grid e dados simulados via JavaScript.
+                        </p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">CSS Grid</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                        <div class="projeto-links">
+                            <a href="https://pedro07-hub.github.io/dashboad/" target="_blank" class="btn btn-small">
+                                <i class="fas fa-eye"></i> Acessar projeto
+                            </a>
+                            <a href="https://github.com/Pedro07-hub/dashboad.git" target="_blank" class="btn btn-small btn-outline">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em <span class="highlight">Contato</span></h2>
+            <p class="section-subtitle">
+                Vamos trabalhar juntos? Entre em contato para discutir oportunidades.
+            </p>
+            
+            <div class="contato-content">
+                <div class="contato-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Email</h3>
+                            <p>denispedro176@gmail.com</p>
+                            <a href="mailto:denispedro176@gmail.com">Enviar email</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Telefone</h3>
+                            <p>(51) 98166-8710</p>
+                            <a href="tel:+5551981668710">Ligar agora</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Localização</h3>
+                            <p>Gravataí RS, Brasil</p>
+                            <a href="https://www.google.com/maps/place/Gravata%C3%AD,+RS" target="_blank">Ver no mapa</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contato-form" id="contatoForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome *</label>
+                            <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="assunto">Assunto *</label>
+                        <input type="text" id="assunto" name="assunto" required placeholder="Assunto da mensagem">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Digite sua mensagem..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#inicio" class="logo">Pedro<span class="highlight">Denis</span></a>
+                    <p>Desenvolvedor Front-End & Estudante de ADS</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#habilidades">Habilidades</a></li>
+                        <li><a href="#projetos">Projetos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Conecte-se</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/pedro-denis-947798198/" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Pedro07-hub" target="_blank" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/pedrodenis07" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:denispedro176@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Pedro Denis. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <a href="#inicio" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+  document.getElementById("current-year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
