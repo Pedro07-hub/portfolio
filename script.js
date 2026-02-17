@@ -87,28 +87,21 @@ function fixAllLinks() {
 // ============================================
 
 const hamburger = document.getElementById('hamburger');
-const navMenu = document.getElementById('navbar');
+const navbar = document.getElementById('navbar');
 const navLinks = document.querySelectorAll('.nav-link');
 
-if (elementExists(hamburger) && elementExists(navMenu)) {
-    hamburger.addEventListener('click', () => {
-        hamburger.classList.toggle('active');
-        navMenu.classList.toggle('active');
-        document.body.classList.toggle('no-scroll');
-    });
-}
+hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navbar.classList.toggle('active');
+});
 
-if (navLinks.length > 0) {
-    navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            if (elementExists(hamburger) && elementExists(navMenu)) {
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-                document.body.classList.remove('no-scroll');
-            }
-        });
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navbar.classList.remove('active');
     });
-}
+});
+
 
 // ============================================
 // NAVEGAÇÃO SUAVE E LINKS ATIVOS

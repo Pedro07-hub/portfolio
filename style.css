@@ -983,24 +983,7 @@ button {
         font-size: 1.5rem;
     }
     
-    .nav-menu {
-        position: fixed;
-        top: 80px;
-        left: -100%;
-        width: 100%;
-        height: calc(100vh - 80px);
-        background-color: var(--darker-bg);
-        flex-direction: column;
-        align-items: center;
-        justify-content: flex-start;
-        padding-top: 50px;
-        transition: var(--transition);
-        gap: 40px;
-    }
-    
-    .nav-menu.active {
-        left: 0;
-    }
+
     
     .hamburger {
         display: flex;
@@ -1129,3 +1112,45 @@ textarea:focus {
     outline: 2px solid var(--primary-color);
     outline-offset: 2px;
 }
+
+/* ============================================
+   MENU MOBILE
+   ============================================ */
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: flex;
+        z-index: 2000;
+    }
+
+    .navbar {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background-color: rgba(13, 13, 13, 0.98);
+        transition: left 0.3s ease;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .navbar.active {
+        left: 0;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .nav-link {
+        font-size: 1.5rem;
+    }
+
+    body.no-scroll {
+        overflow: hidden;
+    }
+}
+
